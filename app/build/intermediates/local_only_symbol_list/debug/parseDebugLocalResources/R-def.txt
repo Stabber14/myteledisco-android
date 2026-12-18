@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+id code_input
+id file_list
+id phone_input
+id send_code_button
+id submit_code_button
+layout activity_main
+layout browser_activity
+layout code_activity

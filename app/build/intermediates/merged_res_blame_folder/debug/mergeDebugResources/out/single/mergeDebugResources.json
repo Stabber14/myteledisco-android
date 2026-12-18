@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.myteledisco.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.myteledisco.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.myteledisco.app-debug-31:/layout_code_activity.xml.flat",
+        "source": "com.example.myteledisco.app-main-33:/layout/code_activity.xml"
+    },
+    {
+        "merged": "com.example.myteledisco.app-debug-31:/layout_browser_activity.xml.flat",
+        "source": "com.example.myteledisco.app-main-33:/layout/browser_activity.xml"
+    }
+]
